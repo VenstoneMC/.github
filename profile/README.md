@@ -8,6 +8,8 @@ Venstone est un serveur Minecraft français ouvert à tous, pour toutes les plat
 - Site web : https://github.com/VenstoneMC/venstone-website
 - Launcher : https://github.com/VenstoneMC/venstone-launcher
 
+- Launcher (prototype MacOS Swift) : https://github.com/VenstoneMC/venstone-launcher-swift
+- Launcher (prototype Multi-plateforme Rust) : https://github.com/VenstoneMC/venstone-launcher-rust
 
 ## Plugins
 ### Forks
