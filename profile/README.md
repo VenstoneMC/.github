@@ -6,10 +6,7 @@ Venstone est un serveur Minecraft français ouvert à tous, pour toutes les plat
 ## Services
 - Pterodactyl web : https://github.com/VenstoneMC/pterodactyl-apache-php
 - Site web : https://github.com/VenstoneMC/venstone-website
-- Launcher : https://github.com/VenstoneMC/venstone-launcher
-
-- Launcher (prototype MacOS Swift) : https://github.com/VenstoneMC/venstone-launcher-swift
-- Launcher (prototype Multi-plateforme Rust) : https://github.com/VenstoneMC/venstone-launcher-rust
+- Launcher : https://github.com/VenstoneMC/venstone-launcher / https://github.com/VenstoneMC/venstone-launcher-swift
 
 ## Plugins
 ### Forks
